@@ -27,7 +27,7 @@ dependencies = [
     "textual>=7.4,<9",
     # urllib>=2.4.0 fails to validate DLS Kubernetes certificates
     # https://github.com/kubernetes-client/python/issues/2394
-    "urllib3<2.4.0",
+    "urllib3<2.8.2",
 ]
 
 dynamic = ["version"]
